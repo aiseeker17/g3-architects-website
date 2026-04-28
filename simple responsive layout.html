@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple responsive flex</title>
+  <style>
+    .container{
+        display:flex;
+        gap:30px;
+        flex-direction: row;
+    }
+.box
+{
+    background-color: blue;
+    padding: 20px;
+    border-radius: 20px;
+}
+@media screen and (max-width: 1000px) {
+    .container{
+        flex-direction: column;
+    }
+}
+  </style> 
+
+   
+</head>
+<body>
+    <h2>flexible flex</h2>
+    <div class="container">
+        <div class="box">
+           iciis archit <h3>
+                1st box
+            </h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore est exercitationem omnis, ratione cumque ipsam! Sit expedita iusto excepturi, vitae accusamus rerum a quos sunt, commodi offecto, asperiores ad.</p>
+        </div>
+        <div class="box">
+             <h3>
+                2st box
+            </h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolore est exercitationem omnis, ratione cumque ipsam! Sit expedita iusto excepturi, vitae accusamus rerum a quos sunt, commodi off</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive layout</title>
+    <style>
+        body{
+            border: 10px solid red;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+        .image-container{
+            display: flex;
+            gap: 20px;
+        }
+       .image-container img {
+            width: 60%;
+            height: 20%;
+        }
+        .image-container div{
+            width: 50%;
+        }
+        @media screen and (max-width:576px) {
+            .image-container{
+                flex-direction: column-reverse ;
+            }
+            .image-container div{
+                width: 70%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>responsive web</h1>
+        <ol>
+          <li>viewport meta tah</li>
+          <li>css relative uniy</li>
+          <li>image fluid</li>
+          <li>multi-column grid layout</li>
+          <li>menu responsive with js</li>
+          <li></li>
+          <li></li>
+        </ol>
+    </header>
+    <main>
+        <div class="image-container">
+ <img src="images/2.jpg" alt="">
+        </div>
+        <div class="image-container">
+<img src="images/9.jpg" alt="">
+        </div>
+       
+    </main>
+</body>
+</html>

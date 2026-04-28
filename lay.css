@@ -1,0 +1,32 @@
+.sidebar ,.advertise ,.footer ,.main ,.nav ,.header{
+    background-color: bisque;
+    border: 4px dashed purple;
+    padding: 10px;
+}
+.advertise{
+    grid-area: advertise;
+}
+.nav{
+    grid-area: nav;
+}
+.footer{
+    grid-area: footer;
+}
+.main{
+    grid-area: main;
+}
+.header{
+    grid-area: header;
+}
+.sidebar{
+    grid-area: sidebar; 
+}
+.container{
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-areas: 
+" header header header header"
+" nav main main sidebar"
+" nav main main advertise"
+" footer footer footer footer";
+}
